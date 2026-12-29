@@ -1,0 +1,4 @@
+.venv/
+J3sk
+__pycache__/
+*.pyc
