@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Sakshi Suresh Kochhargi portfolio banner</title><desc id="desc">Light data signal blueprint with name, role and value statement.</desc>
+<style>.grid{stroke:#dedce8;stroke-width:1}.trace{fill:none;stroke:#6d47aa;stroke-width:3}.muted{fill:#626274}.text{fill:#111425}.violet{fill:#5f3da8}.node{fill:#6d47aa}.pulse{animation:p 5s ease-in-out infinite}@keyframes p{0%,100%{opacity:.15}50%{opacity:.9}}@media(prefers-reduced-motion:reduce){.pulse{animation:none}}</style>
+<rect width="1200" height="400" fill="#f7f7fb"/><g opacity=".75"><path class="grid" d="M0 40H1200M0 80H1200M0 120H1200M0 160H1200M0 200H1200M0 240H1200M0 280H1200M0 320H1200M0 360H1200M80 0V400M160 0V400M240 0V400M320 0V400M400 0V400M480 0V400M560 0V400M640 0V400M720 0V400M800 0V400M880 0V400M960 0V400M1040 0V400M1120 0V400"/></g>
+<path class="trace" d="M760 300H935V210H1120"/><circle class="node pulse" cx="760" cy="300" r="9"/><circle class="node" cx="935" cy="210" r="7"/><circle class="node" cx="1120" cy="210" r="7"/><path class="trace" d="M820 94H1010V155H1150"/><circle class="node" cx="820" cy="94" r="7"/><circle class="node pulse" cx="1150" cy="155" r="10"/>
+<rect x="68" y="58" width="72" height="3" fill="#6d47aa"/><text x="68" y="94" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" class="violet">PROFILE / SSK</text>
+<text x="68" y="172" font-family="Arial,sans-serif" font-size="54" font-weight="700" class="text">Sakshi Suresh Kochhargi</text>
+<text x="68" y="221" font-family="Arial,sans-serif" font-size="42" font-weight="700" class="violet">Aspiring Developer · Data Engineering · AI</text>
+<text x="68" y="278" font-family="Arial,sans-serif" font-size="34" class="muted">Building practical software, understanding data,</text><text x="68" y="305" font-family="Arial,sans-serif" font-size="34" class="muted">and working toward a career in software engineering.</text>
+<text x="68" y="350" font-family="Arial,sans-serif" font-size="32" font-weight="700" letter-spacing="2" class="muted">JAVA / PYTHON / HTML / GIT / GITHUB</text>
+</svg>
